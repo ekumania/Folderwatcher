@@ -1,0 +1,8 @@
+.venv/
+build/
+dist/
+*.spec
+app.ico
+__pycache__/
+.pytest_cache/
+version_info.txt
